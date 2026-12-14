@@ -24,10 +24,10 @@ and I/O wait. Under WSL the numbers describe the Linux VM, not the Windows host.
 
 ## Install for Kilo
 
-Clone this fork outside the plugin discovery directory:
+Clone the repository outside the plugin discovery directory:
 
 ```bash
-git clone https://github.com/Malkovsky/opencode-system-monitor.git ~/opencode-system-monitor
+git clone https://github.com/Sanket758/opencode-system-monitor.git ~/opencode-system-monitor
 ```
 
 Add the absolute path to `kilo.tsx` to the `plugin` list in `~/.config/kilo/tui.json`.
@@ -40,7 +40,7 @@ Replace `/home/user` with your home directory and restart Kilo. Open a session w
 ## Install for OpenCode
 
 ```bash
-git clone --depth 1 https://github.com/Malkovsky/opencode-system-monitor.git ~/.config/opencode/plugins/system-monitor
+git clone --depth 1 https://github.com/Sanket758/opencode-system-monitor.git ~/.config/opencode/plugins/system-monitor
 ```
 
 That is the whole thing. OpenCode auto-discovers every directory under
